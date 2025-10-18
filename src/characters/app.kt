@@ -1,5 +1,4 @@
 package characters
-
 import world.Quest
 
 fun main() {
